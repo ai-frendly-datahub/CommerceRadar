@@ -1,6 +1,6 @@
 {
   "category": "commerce",
-  "generated_at": "2026-12-03T19:45:09.232613+00:00",
+  "generated_at": "2026-12-05T01:07:02.287433+00:00",
   "sources_enabled": 4,
   "sources_fresh": 4,
   "collection_errors": 0,
@@ -8,13 +8,13 @@
     "required": 0,
     "passed": 0
   },
-  "daily_review_items": 21,
+  "daily_review_items": 22,
   "pending_evidence_items": 0,
   "warnings": [
     "sample quality score below threshold",
     "evidence records are expired or expiring soon"
   ],
-  "summary_file": "commerce_20261204_summary.json",
+  "summary_file": "commerce_20261205_summary.json",
   "data_quality_checks": {
     "row_counts": {
       "manufacturers": 2,
